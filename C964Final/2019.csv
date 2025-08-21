@@ -1,0 +1,264 @@
+Country,Year,Attack Type,Number of Affected Users,Security Vulnerability Type,Defense Mechanism Used
+China,2019,Phishing,773169,Unpatched Software,VPN
+China,2019,Ransomware,295961,Unpatched Software,Firewall
+China,2019,Phishing,493675,Zero-day,VPN
+India,2019,Ransomware,583204,Zero-day,Firewall
+UK,2019,Malware,578443,Social Engineering,Firewall
+UK,2019,Man-in-the-Middle,757694,Unpatched Software,Encryption
+Australia,2019,Malware,984411,Unpatched Software,Antivirus
+India,2019,Man-in-the-Middle,799474,Zero-day,AI-based Detection
+India,2019,Phishing,40718,Zero-day,VPN
+UK,2019,Phishing,28321,Unpatched Software,Antivirus
+Japan,2019,Malware,605166,Weak Passwords,Encryption
+Japan,2019,Man-in-the-Middle,645097,Zero-day,Firewall
+UK,2019,Malware,393748,Unpatched Software,AI-based Detection
+India,2019,Phishing,141627,Unpatched Software,AI-based Detection
+Brazil,2019,SQL Injection,826256,Zero-day,VPN
+China,2019,Ransomware,175261,Zero-day,VPN
+Australia,2019,Man-in-the-Middle,112313,Social Engineering,Firewall
+Russia,2019,Man-in-the-Middle,259993,Weak Passwords,Antivirus
+UK,2019,Phishing,232359,Social Engineering,Firewall
+China,2019,DDoS,86783,Weak Passwords,Antivirus
+Russia,2019,Man-in-the-Middle,521877,Zero-day,Encryption
+Japan,2019,DDoS,491269,Zero-day,Firewall
+China,2019,Phishing,341100,Social Engineering,Firewall
+China,2019,Ransomware,175038,Weak Passwords,VPN
+India,2019,Man-in-the-Middle,633466,Zero-day,AI-based Detection
+India,2019,DDoS,147761,Unpatched Software,AI-based Detection
+India,2019,DDoS,116906,Social Engineering,VPN
+Australia,2019,Phishing,812343,Social Engineering,Antivirus
+Australia,2019,Phishing,902654,Social Engineering,Antivirus
+Brazil,2019,SQL Injection,595157,Zero-day,Encryption
+Germany,2019,Malware,862136,Zero-day,VPN
+USA,2019,Malware,98018,Zero-day,VPN
+India,2019,Ransomware,429224,Social Engineering,AI-based Detection
+India,2019,DDoS,857688,Zero-day,Antivirus
+Germany,2019,Phishing,950451,Weak Passwords,AI-based Detection
+France,2019,Malware,571521,Weak Passwords,Antivirus
+Russia,2019,SQL Injection,681856,Zero-day,VPN
+France,2019,Phishing,298096,Social Engineering,Firewall
+Australia,2019,SQL Injection,496667,Zero-day,Antivirus
+China,2019,Ransomware,713584,Weak Passwords,Firewall
+USA,2019,Ransomware,51219,Zero-day,Encryption
+UK,2019,Phishing,902952,Weak Passwords,Encryption
+UK,2019,Malware,440178,Unpatched Software,VPN
+USA,2019,SQL Injection,898679,Zero-day,Firewall
+Brazil,2019,Malware,269271,Unpatched Software,Antivirus
+Russia,2019,Ransomware,217438,Social Engineering,Firewall
+France,2019,Man-in-the-Middle,929020,Weak Passwords,Antivirus
+UK,2019,Phishing,232665,Social Engineering,AI-based Detection
+Germany,2019,SQL Injection,408103,Unpatched Software,Firewall
+France,2019,SQL Injection,304257,Weak Passwords,Antivirus
+UK,2019,Phishing,428615,Social Engineering,AI-based Detection
+UK,2019,Man-in-the-Middle,325827,Zero-day,Antivirus
+Australia,2019,DDoS,163975,Unpatched Software,Firewall
+UK,2019,Ransomware,354024,Weak Passwords,AI-based Detection
+Germany,2019,Man-in-the-Middle,445254,Unpatched Software,VPN
+Japan,2019,SQL Injection,682430,Zero-day,VPN
+Russia,2019,Man-in-the-Middle,515797,Social Engineering,Firewall
+France,2019,DDoS,460544,Weak Passwords,Firewall
+UK,2019,Man-in-the-Middle,422890,Social Engineering,VPN
+Russia,2019,Phishing,808318,Social Engineering,Antivirus
+USA,2019,SQL Injection,378105,Weak Passwords,Encryption
+USA,2019,Ransomware,46960,Zero-day,AI-based Detection
+USA,2019,DDoS,78873,Weak Passwords,Encryption
+USA,2019,Man-in-the-Middle,896828,Weak Passwords,Firewall
+USA,2019,Phishing,25946,Weak Passwords,AI-based Detection
+UK,2019,DDoS,168951,Social Engineering,VPN
+USA,2019,Malware,506149,Social Engineering,Encryption
+France,2019,Man-in-the-Middle,561713,Unpatched Software,Firewall
+Germany,2019,DDoS,491791,Zero-day,Encryption
+France,2019,Malware,881326,Unpatched Software,Firewall
+Russia,2019,Ransomware,605427,Zero-day,Encryption
+UK,2019,Phishing,467349,Zero-day,Firewall
+UK,2019,Phishing,133632,Weak Passwords,Firewall
+China,2019,Malware,761390,Weak Passwords,Antivirus
+France,2019,Phishing,998507,Weak Passwords,AI-based Detection
+UK,2019,Phishing,197590,Zero-day,Encryption
+Brazil,2019,Man-in-the-Middle,311908,Weak Passwords,Encryption
+Japan,2019,Malware,233545,Zero-day,Antivirus
+Russia,2019,Malware,500655,Zero-day,AI-based Detection
+France,2019,Phishing,96640,Social Engineering,Antivirus
+Brazil,2019,Malware,713035,Social Engineering,AI-based Detection
+UK,2019,DDoS,19007,Unpatched Software,VPN
+India,2019,Malware,358371,Weak Passwords,AI-based Detection
+Australia,2019,Phishing,212267,Zero-day,Antivirus
+Brazil,2019,Man-in-the-Middle,739981,Social Engineering,Antivirus
+Australia,2019,DDoS,775033,Zero-day,Antivirus
+China,2019,Malware,520232,Weak Passwords,Encryption
+USA,2019,SQL Injection,36804,Weak Passwords,VPN
+India,2019,SQL Injection,186842,Zero-day,VPN
+Australia,2019,SQL Injection,269314,Social Engineering,VPN
+UK,2019,Man-in-the-Middle,696199,Weak Passwords,Encryption
+Brazil,2019,Ransomware,581616,Social Engineering,Encryption
+Brazil,2019,Ransomware,47737,Social Engineering,Encryption
+Australia,2019,DDoS,949862,Weak Passwords,Firewall
+India,2019,Phishing,289539,Unpatched Software,Antivirus
+Australia,2019,DDoS,588345,Unpatched Software,Firewall
+UK,2019,Phishing,831367,Social Engineering,Antivirus
+Brazil,2019,Man-in-the-Middle,880671,Social Engineering,Firewall
+UK,2019,Malware,798717,Social Engineering,Encryption
+Brazil,2019,DDoS,899413,Weak Passwords,Encryption
+Germany,2019,Man-in-the-Middle,276197,Zero-day,Firewall
+Japan,2019,DDoS,214152,Weak Passwords,Firewall
+Japan,2019,Malware,977185,Social Engineering,Antivirus
+India,2019,Malware,267401,Zero-day,Firewall
+China,2019,SQL Injection,796878,Zero-day,Antivirus
+Australia,2019,Ransomware,729109,Weak Passwords,VPN
+Russia,2019,Phishing,839921,Zero-day,Antivirus
+France,2019,Malware,312314,Social Engineering,AI-based Detection
+India,2019,Ransomware,46972,Social Engineering,VPN
+Germany,2019,Man-in-the-Middle,544648,Weak Passwords,Antivirus
+Russia,2019,Ransomware,490910,Zero-day,AI-based Detection
+China,2019,Man-in-the-Middle,842637,Unpatched Software,AI-based Detection
+Japan,2019,Man-in-the-Middle,163110,Zero-day,Encryption
+Russia,2019,Ransomware,354784,Social Engineering,AI-based Detection
+Australia,2019,SQL Injection,605470,Unpatched Software,Encryption
+Japan,2019,Man-in-the-Middle,560693,Weak Passwords,Firewall
+China,2019,Phishing,65176,Weak Passwords,Encryption
+UK,2019,SQL Injection,455556,Social Engineering,Firewall
+UK,2019,SQL Injection,483585,Unpatched Software,Encryption
+Australia,2019,SQL Injection,293647,Social Engineering,AI-based Detection
+India,2019,DDoS,47191,Unpatched Software,VPN
+UK,2019,Phishing,828382,Weak Passwords,AI-based Detection
+France,2019,Man-in-the-Middle,450466,Unpatched Software,VPN
+Australia,2019,Phishing,507976,Zero-day,AI-based Detection
+China,2019,SQL Injection,891504,Zero-day,Firewall
+France,2019,SQL Injection,945154,Social Engineering,AI-based Detection
+Australia,2019,Phishing,971148,Unpatched Software,Firewall
+Germany,2019,Malware,360381,Zero-day,VPN
+Brazil,2019,DDoS,400214,Zero-day,Firewall
+Japan,2019,Man-in-the-Middle,407485,Unpatched Software,AI-based Detection
+USA,2019,Malware,412236,Weak Passwords,Antivirus
+USA,2019,Ransomware,451510,Zero-day,VPN
+Japan,2019,DDoS,567370,Unpatched Software,VPN
+France,2019,Man-in-the-Middle,460984,Zero-day,Firewall
+France,2019,SQL Injection,399457,Weak Passwords,Firewall
+Germany,2019,Phishing,679314,Unpatched Software,Antivirus
+India,2019,Ransomware,912202,Weak Passwords,VPN
+Russia,2019,DDoS,985398,Social Engineering,Antivirus
+Brazil,2019,SQL Injection,975019,Unpatched Software,Firewall
+Japan,2019,DDoS,920270,Unpatched Software,Antivirus
+Australia,2019,Malware,217863,Unpatched Software,VPN
+USA,2019,DDoS,411707,Social Engineering,VPN
+USA,2019,DDoS,513601,Unpatched Software,VPN
+France,2019,Ransomware,264088,Weak Passwords,AI-based Detection
+Germany,2019,Malware,32423,Weak Passwords,Antivirus
+China,2019,Ransomware,555153,Zero-day,Encryption
+Russia,2019,Man-in-the-Middle,633511,Zero-day,VPN
+Brazil,2019,SQL Injection,748146,Weak Passwords,AI-based Detection
+France,2019,Malware,603904,Unpatched Software,Firewall
+USA,2019,DDoS,266748,Unpatched Software,Antivirus
+India,2019,SQL Injection,514826,Unpatched Software,Firewall
+Japan,2019,Malware,235399,Social Engineering,Antivirus
+India,2019,SQL Injection,764974,Weak Passwords,VPN
+Brazil,2019,Ransomware,785564,Unpatched Software,Antivirus
+UK,2019,Ransomware,799372,Zero-day,AI-based Detection
+Brazil,2019,SQL Injection,381105,Weak Passwords,Encryption
+Australia,2019,Ransomware,126770,Weak Passwords,Encryption
+France,2019,DDoS,47104,Social Engineering,VPN
+Australia,2019,DDoS,22739,Unpatched Software,Firewall
+Japan,2019,Malware,52191,Weak Passwords,Antivirus
+India,2019,DDoS,891815,Weak Passwords,Antivirus
+Brazil,2019,Ransomware,701522,Social Engineering,VPN
+Japan,2019,Ransomware,358572,Weak Passwords,VPN
+China,2019,Man-in-the-Middle,277875,Social Engineering,Antivirus
+Japan,2019,SQL Injection,126120,Social Engineering,Encryption
+Russia,2019,Malware,945465,Weak Passwords,Firewall
+France,2019,SQL Injection,278315,Unpatched Software,VPN
+Russia,2019,Malware,217880,Unpatched Software,VPN
+India,2019,Ransomware,453441,Unpatched Software,VPN
+France,2019,DDoS,192293,Weak Passwords,VPN
+Russia,2019,Man-in-the-Middle,565292,Unpatched Software,Antivirus
+USA,2019,Phishing,849084,Zero-day,VPN
+India,2019,DDoS,612030,Unpatched Software,Antivirus
+Australia,2019,Man-in-the-Middle,551100,Zero-day,VPN
+Germany,2019,Ransomware,257068,Social Engineering,AI-based Detection
+Australia,2019,SQL Injection,915247,Zero-day,Encryption
+India,2019,SQL Injection,862718,Weak Passwords,Antivirus
+Russia,2019,Man-in-the-Middle,386691,Weak Passwords,AI-based Detection
+Japan,2019,DDoS,645578,Weak Passwords,AI-based Detection
+Germany,2019,SQL Injection,848517,Unpatched Software,Antivirus
+France,2019,Malware,897755,Social Engineering,Antivirus
+India,2019,Phishing,629687,Social Engineering,Firewall
+China,2019,Man-in-the-Middle,586131,Unpatched Software,Antivirus
+Japan,2019,Ransomware,721984,Weak Passwords,VPN
+UK,2019,Man-in-the-Middle,844953,Weak Passwords,Antivirus
+France,2019,SQL Injection,755230,Weak Passwords,AI-based Detection
+Australia,2019,Man-in-the-Middle,366318,Unpatched Software,VPN
+Japan,2019,SQL Injection,214195,Zero-day,Antivirus
+Russia,2019,DDoS,705326,Unpatched Software,Encryption
+Brazil,2019,SQL Injection,86583,Social Engineering,Firewall
+Germany,2019,SQL Injection,989592,Weak Passwords,Antivirus
+Brazil,2019,DDoS,615305,Zero-day,Antivirus
+India,2019,Phishing,880546,Zero-day,VPN
+France,2019,DDoS,966010,Weak Passwords,Encryption
+Brazil,2019,SQL Injection,703282,Weak Passwords,Encryption
+UK,2019,Man-in-the-Middle,937987,Weak Passwords,VPN
+India,2019,DDoS,961173,Social Engineering,VPN
+Germany,2019,SQL Injection,362642,Social Engineering,Encryption
+Brazil,2019,Phishing,817268,Zero-day,VPN
+China,2019,Ransomware,666683,Zero-day,Encryption
+France,2019,Phishing,597542,Weak Passwords,VPN
+USA,2019,Man-in-the-Middle,43140,Social Engineering,AI-based Detection
+China,2019,SQL Injection,252025,Zero-day,Encryption
+Australia,2019,Man-in-the-Middle,677755,Social Engineering,Firewall
+Brazil,2019,DDoS,198563,Social Engineering,Firewall
+Russia,2019,Malware,367712,Weak Passwords,Firewall
+UK,2019,SQL Injection,263110,Social Engineering,Firewall
+Japan,2019,Phishing,706019,Zero-day,Encryption
+Brazil,2019,Ransomware,919425,Unpatched Software,Encryption
+Australia,2019,Malware,208089,Zero-day,Antivirus
+China,2019,Malware,863510,Weak Passwords,VPN
+Japan,2019,Man-in-the-Middle,549197,Social Engineering,Antivirus
+France,2019,Phishing,526220,Social Engineering,AI-based Detection
+India,2019,Phishing,344693,Social Engineering,Encryption
+Russia,2019,Ransomware,722544,Social Engineering,Encryption
+UK,2019,SQL Injection,464960,Unpatched Software,Encryption
+USA,2019,Ransomware,51619,Unpatched Software,VPN
+USA,2019,SQL Injection,51312,Social Engineering,AI-based Detection
+Germany,2019,SQL Injection,149171,Zero-day,VPN
+France,2019,Phishing,869751,Zero-day,Firewall
+Japan,2019,Man-in-the-Middle,130309,Zero-day,AI-based Detection
+UK,2019,Malware,791265,Social Engineering,Firewall
+USA,2019,Malware,969699,Social Engineering,Firewall
+Germany,2019,Phishing,112635,Weak Passwords,Firewall
+Russia,2019,Ransomware,123757,Social Engineering,Encryption
+Australia,2019,Man-in-the-Middle,286038,Social Engineering,Encryption
+UK,2019,Phishing,60183,Unpatched Software,AI-based Detection
+UK,2019,DDoS,127817,Weak Passwords,Antivirus
+Russia,2019,SQL Injection,299403,Unpatched Software,Antivirus
+USA,2019,DDoS,441744,Weak Passwords,Firewall
+India,2019,Man-in-the-Middle,48647,Zero-day,Encryption
+USA,2019,Malware,93580,Unpatched Software,VPN
+China,2019,Malware,303469,Social Engineering,VPN
+Brazil,2019,Malware,281096,Zero-day,AI-based Detection
+France,2019,DDoS,835349,Unpatched Software,VPN
+USA,2019,DDoS,426349,Unpatched Software,Encryption
+China,2019,Man-in-the-Middle,739538,Zero-day,Encryption
+UK,2019,Man-in-the-Middle,384185,Weak Passwords,Firewall
+USA,2019,Ransomware,206631,Zero-day,AI-based Detection
+Brazil,2019,Malware,989421,Zero-day,Firewall
+Australia,2019,DDoS,172782,Social Engineering,VPN
+Australia,2019,DDoS,76358,Weak Passwords,Encryption
+China,2019,DDoS,761910,Zero-day,Antivirus
+Germany,2019,Phishing,647613,Social Engineering,Antivirus
+France,2019,DDoS,877224,Unpatched Software,Encryption
+Russia,2019,Malware,148622,Weak Passwords,Firewall
+China,2019,SQL Injection,19575,Zero-day,AI-based Detection
+China,2019,Man-in-the-Middle,985505,Social Engineering,Encryption
+Russia,2019,Phishing,826778,Zero-day,AI-based Detection
+Brazil,2019,DDoS,119319,Zero-day,Firewall
+Brazil,2019,Malware,883977,Unpatched Software,Antivirus
+France,2019,Ransomware,63872,Unpatched Software,Firewall
+Russia,2019,SQL Injection,979308,Social Engineering,Firewall
+Brazil,2019,Phishing,43771,Zero-day,Encryption
+Germany,2019,DDoS,481252,Weak Passwords,Antivirus
+Germany,2019,DDoS,445129,Unpatched Software,Antivirus
+Russia,2019,DDoS,819663,Zero-day,Encryption
+India,2019,Phishing,725325,Zero-day,Firewall
+France,2019,Malware,471898,Social Engineering,VPN
+Russia,2019,SQL Injection,639630,Unpatched Software,Encryption
+India,2019,DDoS,849664,Social Engineering,Antivirus
+Russia,2019,Ransomware,594170,Social Engineering,AI-based Detection
+Germany,2019,Ransomware,76066,Unpatched Software,AI-based Detection

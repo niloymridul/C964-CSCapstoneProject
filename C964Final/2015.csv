@@ -1,0 +1,278 @@
+Country,Year,Attack Type,Number of Affected Users,Security Vulnerability Type,Defense Mechanism Used
+India,2015,DDoS,805278,Social Engineering,Encryption
+Brazil,2015,Ransomware,920172,Weak Passwords,Antivirus
+Australia,2015,DDoS,904805,Zero-day,Encryption
+India,2015,SQL Injection,85255,Unpatched Software,Encryption
+Russia,2015,DDoS,238356,Zero-day,AI-based Detection
+UK,2015,Phishing,17229,Weak Passwords,AI-based Detection
+Brazil,2015,Phishing,191625,Social Engineering,VPN
+China,2015,Phishing,310574,Zero-day,Firewall
+Brazil,2015,DDoS,940656,Weak Passwords,AI-based Detection
+USA,2015,Ransomware,297209,Social Engineering,Firewall
+UK,2015,DDoS,157678,Unpatched Software,Antivirus
+Brazil,2015,Malware,71743,Unpatched Software,VPN
+France,2015,Malware,424,Unpatched Software,Antivirus
+USA,2015,Phishing,291727,Social Engineering,Encryption
+France,2015,SQL Injection,694844,Unpatched Software,Antivirus
+Australia,2015,Malware,120048,Zero-day,Antivirus
+China,2015,Malware,457790,Zero-day,Encryption
+Russia,2015,Malware,282598,Zero-day,VPN
+China,2015,Man-in-the-Middle,529593,Zero-day,VPN
+UK,2015,Ransomware,744505,Unpatched Software,Antivirus
+Japan,2015,Malware,808392,Weak Passwords,AI-based Detection
+UK,2015,Ransomware,21580,Weak Passwords,AI-based Detection
+France,2015,SQL Injection,344516,Zero-day,VPN
+China,2015,DDoS,303975,Social Engineering,Firewall
+India,2015,Malware,28398,Zero-day,Encryption
+Brazil,2015,Ransomware,961557,Unpatched Software,Firewall
+France,2015,SQL Injection,6456,Social Engineering,Firewall
+UK,2015,Phishing,256396,Zero-day,Encryption
+Russia,2015,Malware,80855,Zero-day,AI-based Detection
+Germany,2015,Malware,654633,Weak Passwords,Antivirus
+Japan,2015,SQL Injection,344789,Zero-day,AI-based Detection
+UK,2015,DDoS,890414,Unpatched Software,AI-based Detection
+Russia,2015,SQL Injection,642834,Weak Passwords,Antivirus
+Germany,2015,Phishing,861637,Social Engineering,VPN
+Japan,2015,Malware,899381,Unpatched Software,Firewall
+India,2015,SQL Injection,245370,Social Engineering,AI-based Detection
+China,2015,Ransomware,313384,Social Engineering,Antivirus
+Japan,2015,DDoS,55055,Unpatched Software,VPN
+UK,2015,Ransomware,345825,Zero-day,AI-based Detection
+UK,2015,Man-in-the-Middle,34240,Weak Passwords,Encryption
+India,2015,Phishing,72782,Zero-day,Encryption
+Russia,2015,SQL Injection,559195,Weak Passwords,VPN
+Japan,2015,SQL Injection,43366,Weak Passwords,AI-based Detection
+China,2015,Ransomware,762001,Social Engineering,VPN
+Japan,2015,Man-in-the-Middle,770028,Unpatched Software,Firewall
+Germany,2015,Man-in-the-Middle,311253,Weak Passwords,AI-based Detection
+China,2015,SQL Injection,604786,Zero-day,VPN
+France,2015,Phishing,427167,Unpatched Software,Encryption
+USA,2015,SQL Injection,916744,Social Engineering,Antivirus
+USA,2015,SQL Injection,140958,Social Engineering,AI-based Detection
+China,2015,DDoS,965727,Zero-day,AI-based Detection
+Russia,2015,Malware,20269,Social Engineering,VPN
+Germany,2015,DDoS,323011,Social Engineering,Encryption
+France,2015,Phishing,913027,Unpatched Software,Antivirus
+India,2015,Man-in-the-Middle,416328,Zero-day,Encryption
+UK,2015,Phishing,98634,Social Engineering,VPN
+USA,2015,Man-in-the-Middle,820182,Weak Passwords,Antivirus
+China,2015,SQL Injection,605020,Unpatched Software,Antivirus
+Brazil,2015,Phishing,355008,Unpatched Software,Antivirus
+Australia,2015,Phishing,108767,Unpatched Software,VPN
+India,2015,Malware,913114,Unpatched Software,VPN
+USA,2015,DDoS,854005,Zero-day,AI-based Detection
+UK,2015,Man-in-the-Middle,538338,Zero-day,VPN
+USA,2015,Ransomware,58037,Social Engineering,VPN
+Australia,2015,Ransomware,75314,Unpatched Software,Encryption
+China,2015,DDoS,103079,Social Engineering,Antivirus
+Russia,2015,DDoS,259321,Social Engineering,AI-based Detection
+Australia,2015,Malware,796100,Social Engineering,AI-based Detection
+Brazil,2015,Ransomware,673959,Zero-day,Firewall
+Brazil,2015,Ransomware,879260,Social Engineering,Antivirus
+UK,2015,SQL Injection,943070,Zero-day,VPN
+Brazil,2015,SQL Injection,562552,Unpatched Software,Encryption
+France,2015,Man-in-the-Middle,856278,Zero-day,Firewall
+Brazil,2015,Malware,371048,Zero-day,VPN
+Japan,2015,Malware,915532,Zero-day,Encryption
+India,2015,Malware,924049,Social Engineering,VPN
+Brazil,2015,DDoS,224815,Social Engineering,Firewall
+India,2015,Phishing,471550,Zero-day,VPN
+France,2015,Man-in-the-Middle,808798,Social Engineering,Encryption
+Japan,2015,DDoS,182440,Zero-day,Firewall
+USA,2015,DDoS,365006,Weak Passwords,VPN
+Australia,2015,Malware,680874,Zero-day,Antivirus
+France,2015,SQL Injection,691903,Zero-day,VPN
+India,2015,SQL Injection,916516,Social Engineering,Encryption
+UK,2015,Malware,435994,Unpatched Software,Encryption
+Australia,2015,Ransomware,605536,Unpatched Software,VPN
+India,2015,Ransomware,825941,Unpatched Software,VPN
+UK,2015,Ransomware,893277,Social Engineering,Firewall
+Japan,2015,SQL Injection,452892,Weak Passwords,VPN
+Japan,2015,Ransomware,769596,Weak Passwords,VPN
+Australia,2015,DDoS,479025,Zero-day,Antivirus
+Russia,2015,DDoS,609196,Social Engineering,VPN
+Russia,2015,Man-in-the-Middle,713342,Weak Passwords,Encryption
+UK,2015,Ransomware,281905,Social Engineering,VPN
+India,2015,DDoS,600279,Unpatched Software,AI-based Detection
+UK,2015,Man-in-the-Middle,675955,Zero-day,Antivirus
+Russia,2015,DDoS,467190,Social Engineering,AI-based Detection
+Japan,2015,Malware,418914,Unpatched Software,Firewall
+India,2015,Man-in-the-Middle,694308,Weak Passwords,VPN
+Australia,2015,DDoS,470471,Unpatched Software,VPN
+Japan,2015,Phishing,429920,Zero-day,Encryption
+UK,2015,DDoS,193852,Zero-day,VPN
+Russia,2015,Ransomware,7290,Weak Passwords,AI-based Detection
+UK,2015,Phishing,64082,Social Engineering,Antivirus
+France,2015,Phishing,104619,Unpatched Software,Antivirus
+Australia,2015,Man-in-the-Middle,336650,Zero-day,VPN
+Australia,2015,SQL Injection,852650,Social Engineering,AI-based Detection
+India,2015,SQL Injection,42883,Zero-day,Encryption
+India,2015,Man-in-the-Middle,837320,Social Engineering,VPN
+Japan,2015,SQL Injection,274703,Social Engineering,Encryption
+USA,2015,DDoS,772018,Weak Passwords,Encryption
+USA,2015,SQL Injection,763017,Social Engineering,Firewall
+Russia,2015,Ransomware,71334,Unpatched Software,AI-based Detection
+Brazil,2015,Phishing,82841,Social Engineering,Encryption
+India,2015,Ransomware,818172,Social Engineering,VPN
+China,2015,SQL Injection,712886,Weak Passwords,Antivirus
+USA,2015,Man-in-the-Middle,270984,Zero-day,Encryption
+Germany,2015,SQL Injection,944106,Unpatched Software,VPN
+USA,2015,Man-in-the-Middle,428556,Weak Passwords,Antivirus
+India,2015,Ransomware,41635,Unpatched Software,Encryption
+India,2015,DDoS,585934,Unpatched Software,Antivirus
+Japan,2015,Malware,182338,Social Engineering,Firewall
+China,2015,Ransomware,887037,Unpatched Software,VPN
+Japan,2015,Malware,775042,Zero-day,Encryption
+USA,2015,DDoS,391982,Social Engineering,Firewall
+Australia,2015,SQL Injection,804658,Unpatched Software,AI-based Detection
+India,2015,Ransomware,59582,Unpatched Software,VPN
+India,2015,SQL Injection,631420,Unpatched Software,Firewall
+China,2015,Ransomware,962452,Unpatched Software,Encryption
+UK,2015,Malware,284512,Social Engineering,Antivirus
+UK,2015,SQL Injection,474585,Unpatched Software,Firewall
+Australia,2015,DDoS,419127,Social Engineering,Firewall
+India,2015,Malware,970056,Unpatched Software,Firewall
+Brazil,2015,Malware,49473,Social Engineering,Firewall
+Brazil,2015,SQL Injection,16957,Zero-day,Firewall
+UK,2015,Man-in-the-Middle,733671,Zero-day,VPN
+USA,2015,Phishing,197305,Unpatched Software,AI-based Detection
+UK,2015,Phishing,893284,Unpatched Software,AI-based Detection
+France,2015,Phishing,282583,Weak Passwords,VPN
+France,2015,Phishing,551812,Weak Passwords,Encryption
+China,2015,DDoS,399851,Social Engineering,VPN
+USA,2015,Ransomware,905935,Unpatched Software,VPN
+India,2015,Man-in-the-Middle,187807,Unpatched Software,VPN
+Japan,2015,Malware,821803,Social Engineering,Firewall
+Australia,2015,Man-in-the-Middle,248083,Social Engineering,Encryption
+Japan,2015,SQL Injection,244406,Social Engineering,VPN
+India,2015,Man-in-the-Middle,358210,Zero-day,AI-based Detection
+UK,2015,Man-in-the-Middle,976213,Social Engineering,Firewall
+UK,2015,Phishing,312051,Unpatched Software,VPN
+Germany,2015,Man-in-the-Middle,819676,Zero-day,Antivirus
+France,2015,Malware,789673,Weak Passwords,Antivirus
+China,2015,Phishing,914743,Social Engineering,AI-based Detection
+Brazil,2015,Phishing,593384,Zero-day,Firewall
+France,2015,SQL Injection,72222,Weak Passwords,Firewall
+Russia,2015,Man-in-the-Middle,566542,Weak Passwords,Firewall
+USA,2015,Man-in-the-Middle,448426,Weak Passwords,VPN
+France,2015,Malware,610049,Social Engineering,AI-based Detection
+Brazil,2015,SQL Injection,694491,Unpatched Software,Firewall
+Australia,2015,DDoS,297721,Weak Passwords,Antivirus
+Germany,2015,DDoS,846200,Social Engineering,AI-based Detection
+Japan,2015,Phishing,552342,Zero-day,VPN
+USA,2015,DDoS,232622,Weak Passwords,Antivirus
+India,2015,Malware,917351,Zero-day,Encryption
+Brazil,2015,DDoS,976838,Weak Passwords,Firewall
+UK,2015,Man-in-the-Middle,657442,Social Engineering,Firewall
+France,2015,Ransomware,824619,Social Engineering,Firewall
+Australia,2015,Malware,242247,Social Engineering,Antivirus
+China,2015,Ransomware,99312,Zero-day,AI-based Detection
+France,2015,DDoS,50427,Zero-day,Encryption
+India,2015,Man-in-the-Middle,357124,Weak Passwords,Antivirus
+Japan,2015,DDoS,207244,Zero-day,Antivirus
+Australia,2015,Phishing,639279,Zero-day,VPN
+USA,2015,Ransomware,366147,Weak Passwords,VPN
+Germany,2015,DDoS,33098,Zero-day,AI-based Detection
+India,2015,Ransomware,503774,Zero-day,Firewall
+UK,2015,Ransomware,368441,Weak Passwords,AI-based Detection
+USA,2015,SQL Injection,117454,Unpatched Software,Firewall
+France,2015,Malware,987350,Zero-day,Antivirus
+UK,2015,Malware,767562,Zero-day,Antivirus
+Brazil,2015,Malware,956965,Unpatched Software,Encryption
+Germany,2015,DDoS,931456,Zero-day,AI-based Detection
+Japan,2015,DDoS,680720,Zero-day,Encryption
+Germany,2015,Malware,526658,Weak Passwords,VPN
+Russia,2015,SQL Injection,645774,Social Engineering,Firewall
+China,2015,Man-in-the-Middle,623301,Social Engineering,VPN
+Russia,2015,Phishing,720643,Social Engineering,Firewall
+Germany,2015,Man-in-the-Middle,775866,Weak Passwords,AI-based Detection
+UK,2015,Ransomware,534962,Weak Passwords,Encryption
+USA,2015,DDoS,75167,Unpatched Software,VPN
+Japan,2015,Man-in-the-Middle,685261,Unpatched Software,AI-based Detection
+Germany,2015,Ransomware,742272,Zero-day,Antivirus
+France,2015,Malware,899215,Weak Passwords,Antivirus
+Russia,2015,DDoS,807631,Weak Passwords,Firewall
+Brazil,2015,Malware,686119,Weak Passwords,VPN
+Brazil,2015,Malware,184554,Zero-day,AI-based Detection
+Brazil,2015,SQL Injection,445422,Unpatched Software,AI-based Detection
+USA,2015,SQL Injection,239853,Unpatched Software,Encryption
+Germany,2015,Ransomware,419344,Zero-day,Firewall
+Russia,2015,Phishing,867302,Social Engineering,Firewall
+Japan,2015,DDoS,769794,Zero-day,AI-based Detection
+UK,2015,Ransomware,483598,Zero-day,Antivirus
+France,2015,SQL Injection,540718,Zero-day,AI-based Detection
+USA,2015,DDoS,327171,Unpatched Software,VPN
+India,2015,Malware,252949,Unpatched Software,Firewall
+France,2015,DDoS,538890,Zero-day,Antivirus
+Russia,2015,Man-in-the-Middle,568075,Weak Passwords,Encryption
+France,2015,Phishing,288526,Unpatched Software,Encryption
+Australia,2015,Phishing,389782,Social Engineering,Firewall
+Japan,2015,Man-in-the-Middle,104759,Zero-day,AI-based Detection
+Germany,2015,SQL Injection,1579,Unpatched Software,Antivirus
+China,2015,Man-in-the-Middle,946668,Unpatched Software,Encryption
+France,2015,Malware,205850,Unpatched Software,Firewall
+China,2015,Malware,780527,Zero-day,Antivirus
+Germany,2015,Ransomware,506625,Weak Passwords,VPN
+Russia,2015,Man-in-the-Middle,816455,Unpatched Software,AI-based Detection
+Germany,2015,DDoS,252225,Unpatched Software,Antivirus
+India,2015,Phishing,690500,Weak Passwords,Encryption
+India,2015,Ransomware,898251,Weak Passwords,Antivirus
+Brazil,2015,Man-in-the-Middle,551388,Unpatched Software,Encryption
+USA,2015,Man-in-the-Middle,377602,Zero-day,Firewall
+Russia,2015,Ransomware,879875,Zero-day,Encryption
+Brazil,2015,Phishing,794914,Social Engineering,Firewall
+China,2015,Phishing,541829,Zero-day,Antivirus
+Germany,2015,Man-in-the-Middle,697275,Weak Passwords,Encryption
+Germany,2015,Phishing,124250,Zero-day,AI-based Detection
+UK,2015,Malware,825881,Zero-day,AI-based Detection
+Russia,2015,DDoS,26321,Zero-day,Encryption
+Russia,2015,DDoS,236346,Unpatched Software,AI-based Detection
+Japan,2015,Phishing,850600,Zero-day,Encryption
+India,2015,Man-in-the-Middle,224983,Weak Passwords,AI-based Detection
+USA,2015,Man-in-the-Middle,117231,Unpatched Software,AI-based Detection
+Australia,2015,Phishing,488342,Unpatched Software,Firewall
+Japan,2015,Malware,118734,Unpatched Software,AI-based Detection
+UK,2015,Phishing,630931,Zero-day,AI-based Detection
+France,2015,Man-in-the-Middle,559841,Unpatched Software,VPN
+USA,2015,Malware,542283,Social Engineering,Firewall
+Germany,2015,Phishing,779922,Zero-day,Antivirus
+UK,2015,Phishing,270326,Social Engineering,Firewall
+India,2015,DDoS,513867,Zero-day,Firewall
+Brazil,2015,SQL Injection,988268,Zero-day,VPN
+Australia,2015,DDoS,713160,Unpatched Software,Encryption
+India,2015,Phishing,741259,Unpatched Software,Antivirus
+USA,2015,Ransomware,498089,Weak Passwords,Encryption
+China,2015,Ransomware,748040,Weak Passwords,Firewall
+Japan,2015,Ransomware,443408,Weak Passwords,Encryption
+Russia,2015,SQL Injection,837322,Zero-day,AI-based Detection
+France,2015,Phishing,383484,Unpatched Software,VPN
+Germany,2015,Malware,461291,Social Engineering,AI-based Detection
+France,2015,Malware,573985,Weak Passwords,AI-based Detection
+Russia,2015,Ransomware,716832,Social Engineering,VPN
+USA,2015,Malware,677462,Unpatched Software,AI-based Detection
+Russia,2015,Ransomware,465465,Unpatched Software,Encryption
+France,2015,Phishing,190100,Zero-day,AI-based Detection
+Russia,2015,Malware,477346,Social Engineering,Firewall
+Australia,2015,DDoS,731839,Zero-day,AI-based Detection
+Russia,2015,Malware,977607,Zero-day,AI-based Detection
+France,2015,SQL Injection,596168,Zero-day,Encryption
+UK,2015,Phishing,407233,Unpatched Software,Antivirus
+Japan,2015,Malware,559143,Social Engineering,VPN
+China,2015,Malware,701505,Social Engineering,Antivirus
+Russia,2015,DDoS,23096,Weak Passwords,Firewall
+USA,2015,DDoS,306320,Unpatched Software,AI-based Detection
+UK,2015,Ransomware,712739,Weak Passwords,Antivirus
+China,2015,SQL Injection,90689,Weak Passwords,Antivirus
+Australia,2015,Phishing,666877,Weak Passwords,Antivirus
+Russia,2015,Man-in-the-Middle,616547,Zero-day,AI-based Detection
+UK,2015,DDoS,145401,Unpatched Software,Antivirus
+France,2015,Ransomware,597723,Zero-day,Encryption
+Japan,2015,Phishing,587851,Social Engineering,Encryption
+Russia,2015,Malware,728308,Zero-day,Firewall
+Russia,2015,Ransomware,672033,Social Engineering,Antivirus
+Brazil,2015,Ransomware,545908,Social Engineering,AI-based Detection
+Japan,2015,Man-in-the-Middle,23469,Zero-day,Firewall
+Germany,2015,Ransomware,801948,Zero-day,VPN
+China,2015,SQL Injection,950991,Social Engineering,Encryption
+Brazil,2015,Malware,905770,Zero-day,VPN
+France,2015,Phishing,998011,Zero-day,Encryption

@@ -1,0 +1,300 @@
+Country,Year,Attack Type,Number of Affected Users,Security Vulnerability Type,Defense Mechanism Used
+China,2021,Phishing,628562,Zero-day,AI-based Detection
+Japan,2021,SQL Injection,214372,Unpatched Software,Encryption
+India,2021,SQL Injection,826976,Zero-day,VPN
+UK,2021,Malware,698852,Weak Passwords,Antivirus
+China,2021,Phishing,871600,Unpatched Software,Firewall
+Brazil,2021,DDoS,740257,Weak Passwords,Encryption
+France,2021,DDoS,603327,Unpatched Software,AI-based Detection
+UK,2021,DDoS,276593,Social Engineering,Encryption
+Japan,2021,Ransomware,969517,Weak Passwords,Firewall
+USA,2021,Malware,961868,Unpatched Software,Antivirus
+Russia,2021,Malware,920983,Social Engineering,Encryption
+France,2021,Man-in-the-Middle,357092,Unpatched Software,VPN
+Australia,2021,Malware,708291,Zero-day,AI-based Detection
+USA,2021,SQL Injection,982969,Unpatched Software,Encryption
+Germany,2021,Malware,219703,Social Engineering,Firewall
+Germany,2021,DDoS,8787,Unpatched Software,Encryption
+Russia,2021,SQL Injection,599291,Social Engineering,Firewall
+UK,2021,SQL Injection,986196,Weak Passwords,Encryption
+USA,2021,Man-in-the-Middle,945793,Zero-day,Firewall
+Russia,2021,Malware,869574,Unpatched Software,Antivirus
+Brazil,2021,Malware,937717,Unpatched Software,Encryption
+India,2021,Man-in-the-Middle,416077,Social Engineering,VPN
+USA,2021,DDoS,863623,Weak Passwords,Firewall
+Japan,2021,SQL Injection,164032,Social Engineering,Firewall
+USA,2021,Man-in-the-Middle,48987,Zero-day,VPN
+Russia,2021,SQL Injection,538602,Unpatched Software,VPN
+Germany,2021,Ransomware,254933,Social Engineering,AI-based Detection
+Brazil,2021,SQL Injection,437634,Weak Passwords,AI-based Detection
+Japan,2021,Phishing,558357,Weak Passwords,VPN
+Germany,2021,SQL Injection,61463,Weak Passwords,Antivirus
+Japan,2021,DDoS,311274,Zero-day,Encryption
+UK,2021,DDoS,100486,Unpatched Software,Firewall
+France,2021,Malware,440358,Social Engineering,Antivirus
+Brazil,2021,Man-in-the-Middle,966570,Weak Passwords,Antivirus
+UK,2021,SQL Injection,935572,Social Engineering,Encryption
+Australia,2021,Malware,689681,Weak Passwords,AI-based Detection
+UK,2021,Malware,643714,Weak Passwords,VPN
+India,2021,Man-in-the-Middle,698921,Weak Passwords,Firewall
+Brazil,2021,Ransomware,956893,Social Engineering,Antivirus
+UK,2021,SQL Injection,449333,Unpatched Software,Encryption
+Brazil,2021,SQL Injection,848702,Weak Passwords,Antivirus
+Australia,2021,Ransomware,659734,Unpatched Software,Antivirus
+UK,2021,Phishing,375292,Unpatched Software,Firewall
+Australia,2021,Man-in-the-Middle,404595,Social Engineering,AI-based Detection
+UK,2021,Phishing,542850,Zero-day,Antivirus
+UK,2021,Ransomware,555527,Unpatched Software,Firewall
+UK,2021,Malware,490771,Weak Passwords,Antivirus
+India,2021,DDoS,155426,Zero-day,Firewall
+Brazil,2021,DDoS,126781,Weak Passwords,Antivirus
+Brazil,2021,DDoS,713309,Zero-day,Antivirus
+Russia,2021,DDoS,334528,Weak Passwords,VPN
+Japan,2021,Phishing,573560,Social Engineering,Antivirus
+Brazil,2021,DDoS,683261,Unpatched Software,Antivirus
+Germany,2021,Man-in-the-Middle,361849,Zero-day,Firewall
+Australia,2021,SQL Injection,994468,Unpatched Software,Antivirus
+UK,2021,Man-in-the-Middle,414340,Unpatched Software,AI-based Detection
+UK,2021,Ransomware,634820,Unpatched Software,Encryption
+France,2021,Malware,887718,Zero-day,Antivirus
+Russia,2021,DDoS,686309,Unpatched Software,Antivirus
+India,2021,Man-in-the-Middle,582718,Social Engineering,Encryption
+Japan,2021,Man-in-the-Middle,549640,Social Engineering,Encryption
+France,2021,SQL Injection,577763,Zero-day,AI-based Detection
+Australia,2021,Man-in-the-Middle,255967,Social Engineering,VPN
+USA,2021,Ransomware,231198,Unpatched Software,Encryption
+China,2021,Ransomware,994243,Social Engineering,Firewall
+USA,2021,Phishing,555756,Zero-day,AI-based Detection
+India,2021,SQL Injection,597509,Social Engineering,Firewall
+UK,2021,DDoS,736601,Zero-day,AI-based Detection
+UK,2021,Malware,570243,Unpatched Software,Antivirus
+Russia,2021,Ransomware,501490,Social Engineering,Firewall
+Australia,2021,Man-in-the-Middle,393335,Social Engineering,Antivirus
+UK,2021,Man-in-the-Middle,477493,Unpatched Software,Encryption
+Japan,2021,Phishing,622723,Weak Passwords,AI-based Detection
+Japan,2021,DDoS,887855,Zero-day,AI-based Detection
+USA,2021,Man-in-the-Middle,817386,Zero-day,Firewall
+Germany,2021,DDoS,937384,Unpatched Software,Encryption
+Japan,2021,Phishing,245015,Zero-day,Firewall
+Russia,2021,DDoS,759356,Social Engineering,VPN
+Brazil,2021,DDoS,666096,Zero-day,Encryption
+India,2021,SQL Injection,851981,Zero-day,AI-based Detection
+Russia,2021,Ransomware,904330,Weak Passwords,VPN
+France,2021,Man-in-the-Middle,302180,Weak Passwords,AI-based Detection
+Japan,2021,Man-in-the-Middle,768506,Zero-day,AI-based Detection
+Japan,2021,Ransomware,380970,Weak Passwords,Encryption
+USA,2021,Phishing,248437,Social Engineering,Encryption
+Australia,2021,DDoS,292383,Social Engineering,Encryption
+Russia,2021,DDoS,476758,Unpatched Software,AI-based Detection
+China,2021,Malware,615849,Unpatched Software,Encryption
+France,2021,SQL Injection,235418,Weak Passwords,Encryption
+Japan,2021,DDoS,937562,Zero-day,Firewall
+USA,2021,Ransomware,697935,Social Engineering,AI-based Detection
+Germany,2021,DDoS,823004,Zero-day,Encryption
+Russia,2021,DDoS,394957,Weak Passwords,Antivirus
+USA,2021,Man-in-the-Middle,980367,Unpatched Software,Firewall
+Russia,2021,DDoS,130413,Social Engineering,Encryption
+France,2021,Man-in-the-Middle,757744,Zero-day,Antivirus
+USA,2021,Ransomware,710953,Zero-day,Firewall
+USA,2021,SQL Injection,838652,Social Engineering,Encryption
+Brazil,2021,Phishing,90156,Unpatched Software,Antivirus
+China,2021,Malware,33426,Social Engineering,Antivirus
+China,2021,SQL Injection,155768,Social Engineering,AI-based Detection
+Russia,2021,Man-in-the-Middle,292992,Zero-day,Encryption
+USA,2021,Phishing,260396,Zero-day,Antivirus
+India,2021,Phishing,713949,Unpatched Software,Antivirus
+France,2021,Phishing,573328,Zero-day,AI-based Detection
+France,2021,Man-in-the-Middle,483484,Unpatched Software,VPN
+France,2021,SQL Injection,904598,Social Engineering,AI-based Detection
+India,2021,Ransomware,603402,Zero-day,AI-based Detection
+USA,2021,DDoS,315915,Social Engineering,Antivirus
+Germany,2021,Phishing,374164,Weak Passwords,Antivirus
+Brazil,2021,DDoS,230110,Social Engineering,Antivirus
+China,2021,SQL Injection,730762,Social Engineering,VPN
+Australia,2021,Malware,776819,Unpatched Software,VPN
+Australia,2021,Ransomware,125309,Social Engineering,Antivirus
+Russia,2021,Malware,262500,Social Engineering,AI-based Detection
+Germany,2021,DDoS,510895,Weak Passwords,Antivirus
+Brazil,2021,DDoS,740795,Unpatched Software,Firewall
+Brazil,2021,Ransomware,989151,Social Engineering,AI-based Detection
+Australia,2021,Ransomware,77845,Social Engineering,AI-based Detection
+Australia,2021,Malware,70067,Weak Passwords,VPN
+Japan,2021,SQL Injection,452476,Zero-day,VPN
+Brazil,2021,SQL Injection,654303,Unpatched Software,AI-based Detection
+China,2021,Phishing,884734,Weak Passwords,Encryption
+Japan,2021,Man-in-the-Middle,68886,Weak Passwords,AI-based Detection
+Brazil,2021,DDoS,134998,Zero-day,AI-based Detection
+UK,2021,Malware,984973,Zero-day,Encryption
+China,2021,Man-in-the-Middle,812101,Social Engineering,VPN
+Australia,2021,Ransomware,576302,Zero-day,AI-based Detection
+Russia,2021,Phishing,32743,Zero-day,VPN
+China,2021,SQL Injection,11310,Weak Passwords,Antivirus
+Russia,2021,DDoS,368255,Social Engineering,Encryption
+Russia,2021,Man-in-the-Middle,80069,Unpatched Software,VPN
+Brazil,2021,SQL Injection,807733,Weak Passwords,Encryption
+Brazil,2021,Man-in-the-Middle,625370,Social Engineering,Firewall
+Australia,2021,Malware,247243,Zero-day,Antivirus
+Germany,2021,SQL Injection,383781,Zero-day,Antivirus
+UK,2021,Ransomware,65148,Weak Passwords,VPN
+USA,2021,Man-in-the-Middle,485702,Unpatched Software,Firewall
+Brazil,2021,DDoS,649383,Weak Passwords,Encryption
+France,2021,Ransomware,199832,Weak Passwords,Antivirus
+India,2021,Ransomware,144065,Unpatched Software,Firewall
+Japan,2021,Malware,607544,Weak Passwords,Encryption
+Japan,2021,Ransomware,437649,Weak Passwords,Firewall
+Brazil,2021,SQL Injection,673923,Unpatched Software,Encryption
+India,2021,Man-in-the-Middle,942454,Social Engineering,VPN
+USA,2021,Malware,472835,Unpatched Software,Encryption
+India,2021,SQL Injection,172469,Weak Passwords,Antivirus
+India,2021,Malware,586,Zero-day,VPN
+Japan,2021,Malware,783976,Weak Passwords,Firewall
+Germany,2021,Ransomware,176331,Weak Passwords,Antivirus
+France,2021,Man-in-the-Middle,71156,Social Engineering,Encryption
+Japan,2021,Phishing,854309,Zero-day,Antivirus
+China,2021,SQL Injection,328454,Zero-day,VPN
+Brazil,2021,Ransomware,570810,Social Engineering,Firewall
+China,2021,Ransomware,304804,Weak Passwords,AI-based Detection
+China,2021,Ransomware,255531,Social Engineering,Firewall
+China,2021,SQL Injection,329378,Weak Passwords,VPN
+Japan,2021,Man-in-the-Middle,834355,Unpatched Software,AI-based Detection
+USA,2021,Phishing,159917,Zero-day,Antivirus
+Japan,2021,Man-in-the-Middle,733307,Social Engineering,Firewall
+France,2021,Phishing,537683,Unpatched Software,VPN
+UK,2021,Ransomware,448367,Social Engineering,AI-based Detection
+Japan,2021,Malware,841766,Social Engineering,AI-based Detection
+UK,2021,Phishing,361270,Weak Passwords,VPN
+Russia,2021,SQL Injection,983047,Unpatched Software,Antivirus
+India,2021,SQL Injection,100105,Zero-day,Firewall
+Japan,2021,SQL Injection,667271,Weak Passwords,Firewall
+USA,2021,Phishing,959107,Zero-day,Antivirus
+Germany,2021,Man-in-the-Middle,292854,Unpatched Software,AI-based Detection
+UK,2021,Phishing,408446,Social Engineering,VPN
+France,2021,Malware,894858,Social Engineering,Firewall
+Japan,2021,Man-in-the-Middle,536471,Weak Passwords,Encryption
+China,2021,Man-in-the-Middle,596341,Weak Passwords,AI-based Detection
+Brazil,2021,Ransomware,796351,Weak Passwords,AI-based Detection
+China,2021,Ransomware,92237,Weak Passwords,AI-based Detection
+Australia,2021,Man-in-the-Middle,828293,Weak Passwords,Antivirus
+France,2021,Phishing,380086,Social Engineering,Encryption
+China,2021,DDoS,950257,Weak Passwords,AI-based Detection
+Russia,2021,DDoS,281900,Zero-day,Antivirus
+Australia,2021,Malware,391257,Zero-day,AI-based Detection
+Australia,2021,Man-in-the-Middle,147589,Unpatched Software,Antivirus
+China,2021,Phishing,631101,Zero-day,Firewall
+Germany,2021,Ransomware,242893,Zero-day,Antivirus
+France,2021,Phishing,754278,Social Engineering,Firewall
+UK,2021,Malware,370146,Zero-day,VPN
+China,2021,Man-in-the-Middle,284823,Social Engineering,Antivirus
+UK,2021,Malware,731722,Weak Passwords,VPN
+China,2021,Ransomware,425647,Zero-day,Antivirus
+UK,2021,Malware,347426,Zero-day,Antivirus
+Germany,2021,Phishing,463525,Unpatched Software,AI-based Detection
+India,2021,Malware,769222,Weak Passwords,Antivirus
+China,2021,DDoS,340194,Weak Passwords,VPN
+China,2021,Man-in-the-Middle,935265,Unpatched Software,Firewall
+Japan,2021,Malware,333238,Social Engineering,Firewall
+China,2021,Malware,248859,Social Engineering,Antivirus
+USA,2021,Phishing,671335,Zero-day,Antivirus
+UK,2021,SQL Injection,204624,Unpatched Software,VPN
+Brazil,2021,Phishing,974362,Unpatched Software,Encryption
+Japan,2021,Phishing,755165,Social Engineering,Antivirus
+UK,2021,DDoS,581923,Social Engineering,VPN
+Russia,2021,Ransomware,852965,Weak Passwords,Antivirus
+Brazil,2021,Man-in-the-Middle,566386,Unpatched Software,Encryption
+India,2021,Phishing,517843,Unpatched Software,VPN
+Russia,2021,Man-in-the-Middle,465446,Unpatched Software,Encryption
+France,2021,Man-in-the-Middle,119348,Unpatched Software,Firewall
+France,2021,Malware,169113,Weak Passwords,VPN
+Germany,2021,SQL Injection,519698,Social Engineering,Encryption
+Australia,2021,SQL Injection,49085,Weak Passwords,VPN
+UK,2021,Phishing,396839,Zero-day,Encryption
+Russia,2021,Phishing,699825,Unpatched Software,Antivirus
+UK,2021,Ransomware,755692,Social Engineering,AI-based Detection
+Australia,2021,DDoS,342951,Zero-day,Antivirus
+France,2021,Ransomware,189999,Social Engineering,VPN
+UK,2021,DDoS,829827,Weak Passwords,Antivirus
+France,2021,Phishing,95873,Unpatched Software,Antivirus
+Brazil,2021,Man-in-the-Middle,893986,Unpatched Software,Firewall
+Brazil,2021,Malware,786462,Weak Passwords,Firewall
+UK,2021,SQL Injection,682480,Zero-day,AI-based Detection
+India,2021,SQL Injection,78277,Weak Passwords,Firewall
+Japan,2021,DDoS,81354,Weak Passwords,Firewall
+France,2021,Phishing,542754,Zero-day,VPN
+UK,2021,Phishing,281387,Social Engineering,Firewall
+USA,2021,SQL Injection,982269,Unpatched Software,Antivirus
+Germany,2021,Ransomware,55683,Unpatched Software,AI-based Detection
+India,2021,Ransomware,798498,Zero-day,VPN
+Germany,2021,Malware,518982,Weak Passwords,VPN
+Brazil,2021,SQL Injection,772512,Weak Passwords,Encryption
+India,2021,Ransomware,534013,Unpatched Software,Firewall
+India,2021,Malware,838461,Zero-day,AI-based Detection
+India,2021,DDoS,62194,Zero-day,AI-based Detection
+UK,2021,DDoS,530341,Social Engineering,VPN
+Russia,2021,Phishing,56333,Social Engineering,VPN
+Australia,2021,Man-in-the-Middle,687020,Weak Passwords,Antivirus
+Germany,2021,Phishing,170032,Social Engineering,Encryption
+France,2021,SQL Injection,467551,Unpatched Software,Encryption
+China,2021,SQL Injection,224311,Zero-day,Firewall
+China,2021,SQL Injection,430792,Weak Passwords,Antivirus
+Germany,2021,Ransomware,912847,Weak Passwords,Antivirus
+USA,2021,DDoS,460842,Weak Passwords,AI-based Detection
+USA,2021,Phishing,176772,Unpatched Software,Firewall
+Brazil,2021,SQL Injection,564277,Weak Passwords,Firewall
+Germany,2021,Ransomware,589744,Weak Passwords,VPN
+Russia,2021,Man-in-the-Middle,634390,Zero-day,Antivirus
+Japan,2021,Ransomware,791473,Weak Passwords,Firewall
+Australia,2021,SQL Injection,71557,Social Engineering,Antivirus
+Australia,2021,Malware,357205,Weak Passwords,Antivirus
+Russia,2021,SQL Injection,348118,Zero-day,VPN
+Germany,2021,Man-in-the-Middle,254634,Social Engineering,AI-based Detection
+Japan,2021,SQL Injection,263770,Social Engineering,Antivirus
+USA,2021,DDoS,498904,Zero-day,Antivirus
+Brazil,2021,Malware,298836,Social Engineering,Encryption
+Russia,2021,Man-in-the-Middle,446741,Weak Passwords,Firewall
+Brazil,2021,DDoS,454088,Social Engineering,VPN
+India,2021,Malware,357399,Zero-day,Encryption
+Japan,2021,SQL Injection,604843,Unpatched Software,AI-based Detection
+Russia,2021,SQL Injection,479586,Zero-day,AI-based Detection
+China,2021,Ransomware,698786,Zero-day,Antivirus
+Japan,2021,DDoS,441749,Unpatched Software,AI-based Detection
+Brazil,2021,Ransomware,673933,Zero-day,AI-based Detection
+USA,2021,Ransomware,534283,Social Engineering,VPN
+Russia,2021,SQL Injection,861410,Social Engineering,VPN
+Germany,2021,DDoS,806210,Weak Passwords,Antivirus
+France,2021,Malware,7910,Unpatched Software,Firewall
+UK,2021,Man-in-the-Middle,757595,Weak Passwords,VPN
+Brazil,2021,Malware,334916,Weak Passwords,Firewall
+China,2021,Ransomware,16106,Weak Passwords,Firewall
+USA,2021,Man-in-the-Middle,640851,Zero-day,VPN
+USA,2021,Malware,386686,Zero-day,AI-based Detection
+China,2021,DDoS,954379,Social Engineering,VPN
+Brazil,2021,SQL Injection,258021,Unpatched Software,Encryption
+Russia,2021,Ransomware,920121,Social Engineering,Antivirus
+Australia,2021,SQL Injection,971908,Zero-day,AI-based Detection
+France,2021,SQL Injection,841324,Weak Passwords,Encryption
+France,2021,Ransomware,665023,Unpatched Software,Firewall
+France,2021,Ransomware,533151,Zero-day,Antivirus
+France,2021,Man-in-the-Middle,60431,Weak Passwords,AI-based Detection
+France,2021,Malware,21833,Zero-day,Encryption
+Germany,2021,Malware,334748,Zero-day,Encryption
+Germany,2021,SQL Injection,264662,Social Engineering,AI-based Detection
+India,2021,SQL Injection,942089,Unpatched Software,VPN
+China,2021,Ransomware,998728,Weak Passwords,AI-based Detection
+France,2021,SQL Injection,434504,Social Engineering,AI-based Detection
+Australia,2021,Ransomware,860546,Zero-day,AI-based Detection
+Germany,2021,Malware,606940,Social Engineering,AI-based Detection
+Australia,2021,DDoS,126709,Weak Passwords,Antivirus
+Australia,2021,Malware,434446,Social Engineering,Encryption
+China,2021,Phishing,617987,Social Engineering,Antivirus
+USA,2021,Ransomware,283947,Unpatched Software,AI-based Detection
+France,2021,Ransomware,935319,Social Engineering,Antivirus
+Germany,2021,SQL Injection,693497,Unpatched Software,Antivirus
+India,2021,Ransomware,386911,Social Engineering,Antivirus
+China,2021,Phishing,756305,Weak Passwords,VPN
+France,2021,SQL Injection,704427,Zero-day,VPN
+Germany,2021,Malware,431678,Unpatched Software,Encryption
+Australia,2021,Ransomware,843256,Unpatched Software,Antivirus
+Brazil,2021,Ransomware,849791,Unpatched Software,VPN
+UK,2021,Malware,191427,Zero-day,Encryption
+UK,2021,Ransomware,190694,Social Engineering,Firewall
+Germany,2021,SQL Injection,480984,Zero-day,VPN
